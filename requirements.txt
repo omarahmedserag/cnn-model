@@ -1,0 +1,14 @@
+gymnasium
+gymnasium[classic-control]
+gymnasium[box2d]
+numpy
+opencv-python
+Pillow
+pyyaml
+readchar
+stable-baselines3
+swig
+torch
+torchvision
+tensorflow
+vizdoom
